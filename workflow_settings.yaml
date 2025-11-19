@@ -1,0 +1,4 @@
+defaultProject: sportsbook-analytics
+defaultDataset: dataform
+defaultAssertionDataset: dataform_assertions
+dataformCoreVersion: 3.0.35
